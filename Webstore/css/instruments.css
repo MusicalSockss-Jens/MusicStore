@@ -1,0 +1,80 @@
+/* Instruments List & Product Styling */
+
+/* Instruments List */
+.instruments-list {
+    list-style: none;
+}
+
+.instruments-list li {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: box-shadow 0.3s ease;
+}
+
+.instruments-list li:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.thumb {
+    max-width: 120px;
+    height: auto;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.instruments-list a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.instruments-list strong {
+    color: #222;
+    font-size: 16px;
+}
+
+.instruments-list strong:hover {
+    color: #0056b3;
+}
+
+/* Product Detail Page */
+.product-image {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-details {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+.product-details p {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.product-details strong {
+    color: #333;
+    font-weight: 600;
+}
+
+/* No instruments message */
+.no-items {
+    background: #fffbea;
+    border-left: 4px solid #ffc107;
+    padding: 15px;
+    border-radius: 4px;
+    color: #856404;
+}

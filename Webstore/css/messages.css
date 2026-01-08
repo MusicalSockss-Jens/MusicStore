@@ -1,0 +1,51 @@
+/* Alert & Message Styling */
+
+/* Success messages */
+.message-success,
+p[style*="color:green"] {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+p[style*="color:green"] strong {
+    font-weight: 600;
+}
+
+/* Error messages */
+.message-error,
+p[style*="color:red"] {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+p[style*="color:red"] strong {
+    font-weight: 600;
+}
+
+/* Info messages */
+.message-info {
+    background-color: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+/* Warning messages */
+.message-warning {
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    color: #856404;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}

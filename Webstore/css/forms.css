@@ -1,0 +1,94 @@
+/* Form Styling */
+
+form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    max-width: 600px;
+    margin: 20px 0;
+}
+
+form label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 500;
+    color: #333;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="url"],
+form input[type="number"],
+form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus,
+form input[type="url"]:focus,
+form input[type="number"]:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.1);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+form input[type="checkbox"],
+form input[type="radio"] {
+    margin-right: 8px;
+}
+
+form input[type="checkbox"] + label,
+form input[type="radio"] + label {
+    display: inline;
+    margin-left: 5px;
+}
+
+form button,
+form input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+form button:hover,
+form input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+form button:active,
+form input[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* Hidden fields */
+form input[type="hidden"] {
+    display: none;
+}
+
+form br {
+    display: block;
+    margin-bottom: 10px;
+}

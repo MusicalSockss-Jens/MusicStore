@@ -1,0 +1,100 @@
+/* Responsive Design */
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+    header {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+
+    .instruments-list li {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .thumb {
+        max-width: 150px;
+    }
+
+    form {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .product-image {
+        max-width: 100%;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    header {
+        padding: 12px 8px;
+    }
+
+    header h1 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        padding: 10px;
+        background-color: rgba(255,255,255,0.1);
+        border-radius: 4px;
+        text-align: center;
+    }
+
+    main {
+        padding: 15px 10px;
+    }
+
+    main h2 {
+        font-size: 20px;
+    }
+
+    main h1 {
+        font-size: 18px;
+    }
+
+    .instruments-list li {
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+    form button,
+    form input[type="submit"] {
+        width: 100%;
+    }
+
+    footer {
+        padding: 20px 15px;
+        font-size: 14px;
+    }
+}
